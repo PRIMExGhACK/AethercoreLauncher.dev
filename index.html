@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AetherCore Launcher — مشغّل Minecraft مجاني</title>
+  <meta name="description" content="مشغّل أسطوري مبني على Hello Minecraft! Launcher — تحديثات تلقائية، تثبيت مخصص، إدارة حسابات وإصدارات Minecraft بسهولة، وخصوصية كاملة. مجاني بالكامل." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Orbitron:wght@500;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav" aria-label="Primary">
+    <div class="nav__bar" id="navBar">
+      <a href="#home" class="brand" aria-label="AetherCore Launcher">
+        <span class="brand__mark" aria-hidden="true">
+          <img src="launcher.png" alt="" width="640" height="640" />
+        </span>
+        <span class="brand__text">Aether<span class="brand__accent">Core</span></span>
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="#features" class="nav__link">المميزات</a>
+        <a href="#download" class="nav__link">التحميل</a>
+        <a href="#discord" class="nav__link">الديسكورد</a>
+      </div>
+      <a href="#download" class="btn btn--primary btn--sm nav__cta">تحميل مجاني</a>
+      <button class="nav__toggle" id="navToggle" aria-label="القائمة" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__inner">
+
+      <div class="logo-box reveal">
+        <img src="launcher.png" alt="AetherCore Launcher" width="640" height="640" />
+      </div>
+
+      <h1 class="title reveal">AETHER CORE</h1>
+      <div class="subtitle reveal">L A U N C H E R</div>
+      <div class="hero__rule reveal" aria-hidden="true"></div>
+
+      <p class="lede reveal">
+        مشغّل أسطوري مبني على <strong>Hello Minecraft! Launcher</strong> — إدارة حسابات
+        وإصدارات Minecraft بسهولة، مع تحديثات تلقائية فور صدور نسخة جديدة.
+      </p>
+
+      <div class="version-pill reveal"><span class="mono">v1.0.7.0</span>&nbsp;&nbsp;·&nbsp;&nbsp;الإصدار الحالي</div>
+
+      <div class="download-row reveal" id="download">
+        <a class="dl-card" href="https://github.com/babfialbi91-design/AetherCore-downloads/releases/latest/download/AetherCore-Launcher.jar" target="_blank" rel="noopener">
+          <span class="dl-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+          </span>
+          <span class="dl-card__body">
+            <span class="dl-title">نسخة محمولة (JAR)</span>
+            <span class="dl-sub">يتطلب Java 21</span>
+          </span>
+          <span class="dl-card__file mono">AetherCore-Launcher.jar</span>
+        </a>
+        <a class="dl-card dl-card--primary" href="https://github.com/babfialbi91-design/AetherCore-downloads/releases/latest/download/AetherCore-Launcher-Setup.exe" target="_blank" rel="noopener">
+          <span class="dl-card__badge">موصى به</span>
+          <span class="dl-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+          </span>
+          <span class="dl-card__body">
+            <span class="dl-title">المثبّت الكامل — Windows</span>
+            <span class="dl-sub">يتضمّن Java Runtime</span>
+          </span>
+          <span class="dl-card__file mono">AetherCore-Launcher-Setup.exe</span>
+        </a>
+      </div>
+
+      <p class="fine-print reveal">
+        ملف المثبّت يعمل تلقائياً على استبدال أي إصدار قديم دون فقدان البيانات.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <p class="eyebrow">المميزات</p>
+        <h2 class="section__title">كل ما تحتاجه في <span class="grad">مشغّل واحد</span></h2>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card reveal">
+          <span class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9"/><path d="M21 3v6h-6"/><path d="M12 7v5l3 3"/></svg>
+          </span>
+          <h3>تحديثات تلقائية</h3>
+          <p>يتم تحميل النسخ الجديدة في الخلفية مع إشعار داخل المشغل لإعادة التشغيل الآن أو لاحقاً.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg>
+          </span>
+          <h3>مثبّت مخصص</h3>
+          <p>واجهة تثبيت مخصصة مع اتفاقية ترخيص وشروط استخدام واضحة.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <h3>إدارة الحسابات</h3>
+          <p>إدارة حسابات Minecraft وإصدارات اللعبة بسهولة داخل المشغل.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="feature-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <h3>خصوصية كاملة</h3>
+          <p>لا يقوم المشغل بجمع أي بيانات شخصية أو إرسالها إلى أي جهة.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCORD -->
+  <section class="section" id="discord">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <p class="eyebrow">المجتمع</p>
+        <h2 class="section__title">انضم إلى <span class="grad">سيرفرنا</span></h2>
+      </div>
+
+      <div class="discord-card reveal">
+        <div class="discord-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.099.246.197.373.291a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.892.076.076 0 0 0-.04.106c.36.698.772 1.362 1.225 1.994a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.662a.06.06 0 0 0-.031-.028zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.955 2.418-2.157 2.418zm7.974 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+        </div>
+        <p class="discord-card__text">
+          انضم إلى سيرفر AetherCore الرسمي على الديسكورد — آخر الأخبار، الدعم الفني،
+          المسابقات، ومجتمع اللاعبين.
+        </p>
+        <div class="discord-card__chips">
+          <span>آخر الأخبار</span>
+          <span>الدعم الفني</span>
+          <span>المسابقات</span>
+          <span>مجتمع اللاعبين</span>
+        </div>
+        <a class="btn btn--discord" href="https://discord.gg/txCCcwTBh" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.099.246.197.373.291a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.892.076.076 0 0 0-.04.106c.36.698.772 1.362 1.225 1.994a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.662a.06.06 0 0 0-.031-.028zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.955 2.418-2.157 2.418zm7.974 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+          انضمام إلى سيرفر الديسكورد
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__links">
+        <a href="https://github.com/HMCL-dev/HMCL" target="_blank" rel="noopener">مشروع HMCL الأصلي</a>
+        <a href="https://discord.gg/txCCcwTBh" target="_blank" rel="noopener">الديسكورد</a>
+        <a href="#download">التحميل</a>
+      </div>
+      <div class="footer__brand">
+        <img src="launcher.png" alt="" width="640" height="640" />
+        <span class="footer__brand-name">AETHER CORE <span class="footer__launcher">LAUNCHER</span></span>
+      </div>
+      <p class="copyright">
+        © 2026 AetherCore Launcher — مبني على <span lang="en" dir="ltr">Hello Minecraft! Launcher</span> المرخّص برخصة GPL v3
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
